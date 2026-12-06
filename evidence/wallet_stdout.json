@@ -1,0 +1,249 @@
+{
+  "agent": "PnL Autopsy Agent for Solana Treasuries",
+  "generated_at": "2026-12-06T12:08:49+00:00",
+  "wallet": "Fg85CHuerWHjajWaS6NEchiT7CGW4WZ4XEL2nXETVqF8",
+  "methodology": {
+    "decomposition": "idiosyncratic_24h_pct = token 24h change - benchmark 24h change (benchmark = token's CoinGecko category, else SOL; label per-row)",
+    "decoupling": "z-score of 24h (token-SOL) spread vs the token's own 30d daily spread distribution (min 7 days)",
+    "portfolio_effects": "value-weighted sums over the analyzed (top-N by value) holdings using CURRENT balances; weights therefore describe today's treasury, and 24h portfolio change is an approximation, not a traded-PnL ledger",
+    "honesty": "every figure names its source endpoint/RPC call; unfetchable data is reported as unavailable with the error"
+  },
+  "sol_24h_pct": 7.02074,
+  "total_value_usd_top_holdings": 17.23,
+  "holdings_total_from_rpc": 10,
+  "holdings_deep_analyzed": 10,
+  "phase1_pricing": "phase-1 batch pricing unavailable (no key or upstream error \u2014 see sources); fell back to sequential lookup capped at 12 holdings (RPC return order, NOT value-sorted)",
+  "holdings_truncated_note": "showing top 5 of 10 priced holdings; 5 smaller holdings excluded from attribution rows",
+  "unattributable_holdings": 9,
+  "coverage_pct_of_priced_value": 100.0,
+  "coverage_note": "coverage is over PRICED holdings only; unattributable_holdings (no CoinGecko price, often public-tier rate limits) are excluded from total_value_usd_top_holdings entirely",
+  "portfolio_24h": {
+    "approx_total_change_pct": 7.021,
+    "market_effect_pct": 7.021,
+    "idiosyncratic_selection_effect_pct": 0.0,
+    "reading": "idiosyncratic effect >= 0 = selection did not detract vs sectors in this window"
+  },
+  "holdings": [
+    {
+      "mint": "So11111111111111111111111111111112",
+      "amount": 0.286990254,
+      "cg_id": "solana",
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_usd": 60.04,
+      "change_24h_pct": 7.02074,
+      "change_7d_pct": -14.763,
+      "market_cap_usd": 35608003025,
+      "categories": [
+        "Smart Contract Platform",
+        "Solana Ecosystem",
+        "Layer 1 (L1)",
+        "FTX Holdings",
+        "Multicoin Capital Portfolio",
+        "Proof of Stake (PoS)",
+        "Alameda Research Portfolio",
+        "Andreessen Horowitz (a16z) Portfolio",
+        "GMCI Layer 1 Index",
+        "GMCI 30 Index",
+        "Delphi Ventures Portfolio",
+        "GMCI Index",
+        "Polychain Capital Portfolio",
+        "Made in USA",
+        "Coinbase 50 Index",
+        "CoinList Launchpad"
+      ],
+      "value_usd": 17.23,
+      "benchmark_24h_pct": 7.02074,
+      "benchmark_label": "solana (self-benchmark: SOL vs SOL)",
+      "benchmark_source": "coingecko:coins/solana market_data (native SOL is its own ecosystem benchmark)",
+      "decoupling_vs_sol": {
+        "z": 0.0,
+        "n_days": 29,
+        "spread_mean_pct": 0.0,
+        "spread_std_pct": 0.0,
+        "spread_std_used_pct": 0.25,
+        "method": "z of 24h (token-SOL) spread vs 30d daily spread distribution; std floored at 0.25pp"
+      },
+      "onchain_extras": {
+        "top_holders": null,
+        "deepest_pool_usd_reserve": null,
+        "notes": [
+          "top_holders/pools skipped: onchain endpoints need a Demo/Analyst/Pro key \u2014 set COINGECKO_API_KEY to enable"
+        ]
+      },
+      "verdict": "SYSTEMIC \u2014 moving with its sector, not against it",
+      "idiosyncratic_24h_pct": 0.0,
+      "risk_flags": [],
+      "contribution_to_portfolio_24h_pct": 7.0207,
+      "weight_pct": 100.0
+    },
+    {
+      "mint": "6cGQSWy3e4GqQ7Tc7vPm3Hwkpf5QZceGieJu4bVcAYG2",
+      "amount": 29.0,
+      "price_usd": null,
+      "error": "HTTP 404 for https://api.coingecko.com/api/v3/coins/solana/contract/6cGQSWy3e4GqQ7Tc7vPm3Hwkpf5QZceGieJu4bVcAYG2",
+      "verdict": "UNATTRIBUTABLE \u2014 no CoinGecko price for this mint",
+      "symbol": "6cGQSW",
+      "weight_pct": 0.0
+    },
+    {
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "amount": 1.999,
+      "price_usd": null,
+      "error": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key) for https://api.coingecko.com/api/v3/coins/solana/contract/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "verdict": "UNATTRIBUTABLE \u2014 no CoinGecko price for this mint",
+      "symbol": "EPjFWd",
+      "weight_pct": 0.0
+    },
+    {
+      "mint": "3nAykhZsQUmzJJiMkonrJxQnmLJGDWjnWdRZS9q8HdJD",
+      "amount": 5674201.58649,
+      "price_usd": null,
+      "error": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key) for https://api.coingecko.com/api/v3/coins/solana/contract/3nAykhZsQUmzJJiMkonrJxQnmLJGDWjnWdRZS9q8HdJD",
+      "verdict": "UNATTRIBUTABLE \u2014 no CoinGecko price for this mint",
+      "symbol": "3nAykh",
+      "weight_pct": 0.0
+    },
+    {
+      "mint": "AmUMq9qEgGiojorLe2auhYepibJBAyzBmCUePhGXXPPc",
+      "amount": 217208.755413,
+      "price_usd": null,
+      "error": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key) for https://api.coingecko.com/api/v3/coins/solana/contract/AmUMq9qEgGiojorLe2auhYepibJBAyzBmCUePhGXXPPc",
+      "verdict": "UNATTRIBUTABLE \u2014 no CoinGecko price for this mint",
+      "symbol": "AmUMq9",
+      "weight_pct": 0.0
+    }
+  ],
+  "sources": {
+    "solana-rpc:getBalance@https://api.mainnet-beta.solana.com": {
+      "fetched_at": "2026-12-06T12:07:13+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "solana-rpc:getTokenAccountsByOwner:programId=3VQ5DA@https://api.mainnet-beta.solana.com": {
+      "fetched_at": "2026-12-06T12:07:13+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "solana-rpc:getTokenAccountsByOwner:programId=pPxuEB@https://api.mainnet-beta.solana.com": {
+      "fetched_at": "2026-12-06T12:07:13+00:00",
+      "ok": false,
+      "detail": "{'code': -32602, 'message': 'Invalid param: unrecognized Token program id'}"
+    },
+    "solana-rpc:getTokenAccountsByOwner:programId=pPxuEB@https://solana-rpc.publicnode.com": {
+      "fetched_at": "2026-12-06T12:07:13+00:00",
+      "ok": false,
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    "solana-rpc:getTokenAccountsByOwner:programId=pPxuEB@https://rpc.ankr.com/solana": {
+      "fetched_at": "2026-12-06T12:07:13+00:00",
+      "ok": false,
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    "https://api.coingecko.com/api/v3/coins/solana": {
+      "fetched_at": "2026-12-06T12:07:13+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=usd&days=30&interval=daily": {
+      "fetched_at": "2026-12-06T12:07:13+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/So11111111111111111111111111111112,6cGQSWy3e4GqQ7Tc7vPm3Hwkpf5QZceGieJu4bVcAYG2,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,3nAykhZsQUmzJJiMkonrJxQnmLJGDWjnWdRZS9q8HdJD,AmUMq9qEgGiojorLe2auhYepibJBAyzBmCUePhGXXPPc,5cNvz1uRjBV3MuKztLfnBmXzh3aaZ4ov1PYbcZpDejEo,CqdmQkV7nJTFi7HfYJuUjSUqr43tn736qQqbbr7xiUs1,GZjsv77ma8zyV9CqS54iV541QdZcw1HRxP6Bwy7r7ERR,Gxa4PgqdVS9pSmaMMeby89UrzjSRbCpKwnDaCZuWu5HD,Anm9JbZvq4nUqTz395reMYEZ263ktbowkfpb8bDnMAsH": {
+      "fetched_at": "2026-12-06T12:07:13+00:00",
+      "ok": false,
+      "detail": "HTTP 401"
+    },
+    "https://api.coingecko.com/api/v3/coins/solana/contract/6cGQSWy3e4GqQ7Tc7vPm3Hwkpf5QZceGieJu4bVcAYG2": {
+      "fetched_at": "2026-12-06T12:07:14+00:00",
+      "ok": false,
+      "detail": "HTTP 404"
+    },
+    "https://api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/6cGQSWy3e4GqQ7Tc7vPm3Hwkpf5QZceGieJu4bVcAYG2": {
+      "fetched_at": "2026-12-06T12:07:14+00:00",
+      "ok": false,
+      "detail": "HTTP 401"
+    },
+    "https://api.coingecko.com/api/v3/coins/solana/contract/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+      "fetched_at": "2026-12-06T12:07:21+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+      "fetched_at": "2026-12-06T12:07:27+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/solana/contract/3nAykhZsQUmzJJiMkonrJxQnmLJGDWjnWdRZS9q8HdJD": {
+      "fetched_at": "2026-12-06T12:07:33+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/3nAykhZsQUmzJJiMkonrJxQnmLJGDWjnWdRZS9q8HdJD": {
+      "fetched_at": "2026-12-06T12:07:39+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/solana/contract/AmUMq9qEgGiojorLe2auhYepibJBAyzBmCUePhGXXPPc": {
+      "fetched_at": "2026-12-06T12:07:46+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/AmUMq9qEgGiojorLe2auhYepibJBAyzBmCUePhGXXPPc": {
+      "fetched_at": "2026-12-06T12:07:52+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/solana/contract/5cNvz1uRjBV3MuKztLfnBmXzh3aaZ4ov1PYbcZpDejEo": {
+      "fetched_at": "2026-12-06T12:07:58+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/5cNvz1uRjBV3MuKztLfnBmXzh3aaZ4ov1PYbcZpDejEo": {
+      "fetched_at": "2026-12-06T12:08:04+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/solana/contract/CqdmQkV7nJTFi7HfYJuUjSUqr43tn736qQqbbr7xiUs1": {
+      "fetched_at": "2026-12-06T12:08:11+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/CqdmQkV7nJTFi7HfYJuUjSUqr43tn736qQqbbr7xiUs1": {
+      "fetched_at": "2026-12-06T12:08:17+00:00",
+      "ok": false,
+      "detail": "HTTP 401"
+    },
+    "https://api.coingecko.com/api/v3/coins/solana/contract/GZjsv77ma8zyV9CqS54iV541QdZcw1HRxP6Bwy7r7ERR": {
+      "fetched_at": "2026-12-06T12:08:18+00:00",
+      "ok": false,
+      "detail": "HTTP 404"
+    },
+    "https://api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/GZjsv77ma8zyV9CqS54iV541QdZcw1HRxP6Bwy7r7ERR": {
+      "fetched_at": "2026-12-06T12:08:24+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/solana/contract/Gxa4PgqdVS9pSmaMMeby89UrzjSRbCpKwnDaCZuWu5HD": {
+      "fetched_at": "2026-12-06T12:08:30+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/Gxa4PgqdVS9pSmaMMeby89UrzjSRbCpKwnDaCZuWu5HD": {
+      "fetched_at": "2026-12-06T12:08:37+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/solana/contract/Anm9JbZvq4nUqTz395reMYEZ263ktbowkfpb8bDnMAsH": {
+      "fetched_at": "2026-12-06T12:08:43+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/Anm9JbZvq4nUqTz395reMYEZ263ktbowkfpb8bDnMAsH": {
+      "fetched_at": "2026-12-06T12:08:49+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    }
+  }
+}

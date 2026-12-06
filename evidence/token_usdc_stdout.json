@@ -1,0 +1,259 @@
+{
+  "agent": "PnL Autopsy Agent \u2014 single token",
+  "generated_at": "2026-12-06T11:55:49+00:00",
+  "token": {
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "amount": null,
+    "cg_id": "usd-coin",
+    "name": "USDC",
+    "symbol": "USDC",
+    "price_usd": 0.999607,
+    "change_24h_pct": 0.01061,
+    "change_7d_pct": -0.01839,
+    "market_cap_usd": 68750798454,
+    "categories": [
+      "Stablecoins",
+      "USD Stablecoin",
+      "Solana Ecosystem",
+      "Avalanche Ecosystem",
+      "Polygon Ecosystem",
+      "Near Protocol Ecosystem",
+      "Arbitrum Ecosystem",
+      "Celo Ecosystem",
+      "Ethereum Ecosystem",
+      "XDC Ecosystem",
+      "Cronos Ecosystem",
+      "Algorand Ecosystem",
+      "Optimism Ecosystem",
+      "Aptos Ecosystem",
+      "ZkSync Ecosystem",
+      "Sui Ecosystem",
+      "Base Ecosystem",
+      "Injective Ecosystem",
+      "Starknet Ecosystem",
+      "Hedera Ecosystem",
+      "Stellar Ecosystem",
+      "XRP Ledger Ecosystem",
+      "X Layer Ecosystem",
+      "Hyperliquid Ecosystem",
+      "Sonic Ecosystem",
+      "Fiat-backed Stablecoin",
+      "Sei Network Ecosystem",
+      "World Chain Ecosystem",
+      "Morph L2 Ecosystem",
+      "World Liberty Financial Portfolio",
+      "Ink Ecosystem",
+      "Made in USA",
+      "Unichain Ecosystem",
+      "HyperEVM Ecosystem",
+      "Plume Network Ecosystem",
+      "Plasma Ecosystem",
+      "Monad Ecosystem",
+      "Base Native",
+      "MiCA-Compliant Stablecoin",
+      "Arc Ecosystem",
+      "GENIUS Act Compliant Stablecoin",
+      "Pharos Ecosystem",
+      "Elysium (Kinetiq) Ecosystem"
+    ],
+    "benchmark_24h_pct": 0.0378081572173238,
+    "benchmark_label": "category:fiat-backed-stablecoin (Fiat-backed Stablecoin)",
+    "benchmark_source": "coingecko:coins/categories/{id} market_cap_change_24h_percentage",
+    "decoupling_vs_sol": {
+      "z": -1.978,
+      "n_days": 29,
+      "spread_mean_pct": 1.287,
+      "spread_std_pct": 4.228,
+      "spread_std_used_pct": 4.228,
+      "method": "z of 24h (token-SOL) spread vs 30d daily spread distribution; std floored at 0.25pp"
+    },
+    "security": {
+      "mint_authority_live": true,
+      "freeze_authority_live": true,
+      "source": "solana-rpc:getAccountInfo(jsonParsed)",
+      "supply_ui": "8199015355607747"
+    },
+    "onchain_extras": {
+      "top_holders": null,
+      "deepest_pool_usd_reserve": null,
+      "notes": [
+        "top_holders unavailable: HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key) for https://api.coingecko.com/api/v3/onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/top_holders (needs Analyst/Pro key)",
+        "pools unavailable: HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key) for https://api.coingecko.com/api/v3/onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/pools (needs Analyst/Pro key)"
+      ]
+    },
+    "verdict": "SYSTEMIC \u2014 moving with its sector, not against it",
+    "idiosyncratic_24h_pct": -0.027,
+    "risk_flags": [
+      "mint authority still live \u2014 supply can be inflated",
+      "freeze authority live \u2014 wallet balances can be frozen"
+    ],
+    "contribution_to_portfolio_24h_pct": null
+  },
+  "sources": {
+    "https://api.coingecko.com/api/v3/coins/solana": {
+      "fetched_at": "2026-12-06T11:53:32+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=usd&days=30&interval=daily": {
+      "fetched_at": "2026-12-06T11:53:32+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://api.coingecko.com/api/v3/coins/solana/contract/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+      "fetched_at": "2026-12-06T11:53:33+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories": {
+      "fetched_at": "2026-12-06T11:53:33+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/stablecoins": {
+      "fetched_at": "2026-12-06T11:53:39+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/usd-stablecoin": {
+      "fetched_at": "2026-12-06T11:53:45+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/solana-ecosystem": {
+      "fetched_at": "2026-12-06T11:53:51+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/avalanche-ecosystem": {
+      "fetched_at": "2026-12-06T11:53:57+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/polygon-ecosystem": {
+      "fetched_at": "2026-12-06T11:54:03+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/near-protocol-ecosystem": {
+      "fetched_at": "2026-12-06T11:54:09+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/arbitrum-ecosystem": {
+      "fetched_at": "2026-12-06T11:54:15+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/celo-ecosystem": {
+      "fetched_at": "2026-12-06T11:54:22+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/ethereum-ecosystem": {
+      "fetched_at": "2026-12-06T11:54:28+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/xdc-ecosystem": {
+      "fetched_at": "2026-12-06T11:54:34+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/cronos-ecosystem": {
+      "fetched_at": "2026-12-06T11:54:34+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/algorand-ecosystem": {
+      "fetched_at": "2026-12-06T11:54:34+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/optimism-ecosystem": {
+      "fetched_at": "2026-12-06T11:54:35+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/aptos-ecosystem": {
+      "fetched_at": "2026-12-06T11:54:41+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/sui-ecosystem": {
+      "fetched_at": "2026-12-06T11:54:47+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/base-ecosystem": {
+      "fetched_at": "2026-12-06T11:54:53+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/injective-ecosystem": {
+      "fetched_at": "2026-12-06T11:54:59+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/starknet-ecosystem": {
+      "fetched_at": "2026-12-06T11:55:05+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/hedera-ecosystem": {
+      "fetched_at": "2026-12-06T11:55:11+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/stellar-ecosystem": {
+      "fetched_at": "2026-12-06T11:55:17+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/xrp-ledger-ecosystem": {
+      "fetched_at": "2026-12-06T11:55:23+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/x-layer-ecosystem": {
+      "fetched_at": "2026-12-06T11:55:29+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/hyperliquid-ecosystem": {
+      "fetched_at": "2026-12-06T11:55:36+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/sonic-ecosystem": {
+      "fetched_at": "2026-12-06T11:55:36+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://api.coingecko.com/api/v3/coins/categories/fiat-backed-stablecoin": {
+      "fetched_at": "2026-12-06T11:55:36+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=30&interval=daily": {
+      "fetched_at": "2026-12-06T11:55:37+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "solana-rpc:getAccountInfo@https://api.mainnet-beta.solana.com": {
+      "fetched_at": "2026-12-06T11:55:37+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://api.coingecko.com/api/v3/onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/top_holders": {
+      "fetched_at": "2026-12-06T11:55:43+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    },
+    "https://api.coingecko.com/api/v3/onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/pools": {
+      "fetched_at": "2026-12-06T11:55:49+00:00",
+      "ok": false,
+      "detail": "HTTP 429 (rate limited \u2014 retry later or set an Analyst/Pro key)"
+    }
+  }
+}

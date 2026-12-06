@@ -1,0 +1,142 @@
+{
+  "agent": "PnL Autopsy Agent \u2014 single token",
+  "generated_at": "2026-12-06T12:30:15+00:00",
+  "token": {
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "amount": null,
+    "cg_id": "usd-coin",
+    "name": "USDC",
+    "symbol": "USDC",
+    "price_usd": 0.9996,
+    "change_24h_pct": -0.01442,
+    "change_7d_pct": -0.01739,
+    "market_cap_usd": 68750057754,
+    "categories": [
+      "Stablecoins",
+      "USD Stablecoin",
+      "Solana Ecosystem",
+      "Avalanche Ecosystem",
+      "Polygon Ecosystem",
+      "Near Protocol Ecosystem",
+      "Arbitrum Ecosystem",
+      "Celo Ecosystem",
+      "Ethereum Ecosystem",
+      "XDC Ecosystem",
+      "Cronos Ecosystem",
+      "Algorand Ecosystem",
+      "Optimism Ecosystem",
+      "Aptos Ecosystem",
+      "ZkSync Ecosystem",
+      "Sui Ecosystem",
+      "Base Ecosystem",
+      "Injective Ecosystem",
+      "Starknet Ecosystem",
+      "Hedera Ecosystem",
+      "Stellar Ecosystem",
+      "XRP Ledger Ecosystem",
+      "X Layer Ecosystem",
+      "Hyperliquid Ecosystem",
+      "Sonic Ecosystem",
+      "Fiat-backed Stablecoin",
+      "Sei Network Ecosystem",
+      "World Chain Ecosystem",
+      "Morph L2 Ecosystem",
+      "World Liberty Financial Portfolio",
+      "Ink Ecosystem",
+      "Made in USA",
+      "Unichain Ecosystem",
+      "HyperEVM Ecosystem",
+      "Plume Network Ecosystem",
+      "Plasma Ecosystem",
+      "Monad Ecosystem",
+      "Base Native",
+      "MiCA-Compliant Stablecoin",
+      "Arc Ecosystem",
+      "GENIUS Act Compliant Stablecoin",
+      "Pharos Ecosystem",
+      "Elysium (Kinetiq) Ecosystem"
+    ],
+    "benchmark_24h_pct": 0.04606308125889803,
+    "benchmark_label": "category:stablecoins (Stablecoins)",
+    "benchmark_source": "coingecko:coins/categories/{id} market_cap_change_24h_percentage",
+    "decoupling_vs_sol": {
+      "z": -2.453,
+      "n_days": 29,
+      "spread_mean_pct": 1.274,
+      "spread_std_pct": 4.245,
+      "spread_std_used_pct": 4.245,
+      "method": "z of 24h (token-SOL) spread vs 30d daily spread distribution; std floored at 0.25pp"
+    },
+    "security": {
+      "mint_authority_live": true,
+      "freeze_authority_live": true,
+      "source": "solana-rpc:getAccountInfo(jsonParsed)",
+      "supply_ui": "8197674487823704"
+    },
+    "onchain_extras": {
+      "top_holders": {
+        "top1_pct": 23.137,
+        "top10_pct": 38.915,
+        "holders_returned": 10,
+        "source": "coingecko:onchain/networks/solana/tokens/{mint}/top_holders"
+      },
+      "deepest_pool_usd_reserve": 8103142371.6882,
+      "notes": [],
+      "pool_source": "coingecko:onchain/networks/solana/tokens/{mint}/pools"
+    },
+    "verdict": "SYSTEMIC \u2014 moving with its sector, not against it",
+    "idiosyncratic_24h_pct": -0.06,
+    "risk_flags": [
+      "mint authority still live \u2014 supply can be inflated",
+      "freeze authority live \u2014 wallet balances can be frozen"
+    ],
+    "contribution_to_portfolio_24h_pct": null
+  },
+  "sources": {
+    "https://pro-api.coingecko.com/api/v3/coins/solana": {
+      "fetched_at": "2026-12-06T12:30:13+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://pro-api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=usd&days=30&interval=daily": {
+      "fetched_at": "2026-12-06T12:30:14+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://pro-api.coingecko.com/api/v3/coins/solana/contract/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+      "fetched_at": "2026-12-06T12:30:14+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://pro-api.coingecko.com/api/v3/coins/categories": {
+      "fetched_at": "2026-12-06T12:30:14+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://pro-api.coingecko.com/api/v3/coins/categories/stablecoins": {
+      "fetched_at": "2026-12-06T12:30:15+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://pro-api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=30&interval=daily": {
+      "fetched_at": "2026-12-06T12:30:15+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "solana-rpc:getAccountInfo@https://api.mainnet-beta.solana.com": {
+      "fetched_at": "2026-12-06T12:30:15+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/top_holders": {
+      "fetched_at": "2026-12-06T12:30:15+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/pools": {
+      "fetched_at": "2026-12-06T12:30:15+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    }
+  }
+}

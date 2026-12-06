@@ -1,0 +1,12 @@
+# Secrets — never commit the real env file (template stays committable)
+.env
+.env.*
+!.env.example
+
+# Runtime artifacts
+incidents.jsonl
+monitor_state.json
+
+# Python
+__pycache__/
+*.pyc

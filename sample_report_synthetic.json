@@ -1,0 +1,128 @@
+{
+  "agent": "PnL Autopsy Agent for Solana Treasuries",
+  "WARNING": "SYNTHETIC DEMO DATA \u2014 invented numbers to demonstrate the math offline. Not market data.",
+  "generated_at": "2026-12-06T12:10:56+00:00",
+  "wallet": "SYNTHETIC-DEMO-WALLET",
+  "sol_24h_pct": -2.0,
+  "holdings": [
+    {
+      "mint": "MINT_ALPHA",
+      "amount": 10000,
+      "cg_id": "alpha",
+      "name": "Alpha (synthetic)",
+      "symbol": "ALPHA",
+      "price_usd": 2.0,
+      "change_24h_pct": -12.0,
+      "change_7d_pct": -18.0,
+      "market_cap_usd": 100000000.0,
+      "categories": [
+        "Synthetic Category"
+      ],
+      "value_usd": 20000.0,
+      "benchmark_24h_pct": -2.0,
+      "benchmark_label": "category:synthetic-category (Synthetic Category)",
+      "benchmark_source": "coingecko:coins/categories/{id} market_cap_change_24h_percentage",
+      "decoupling_vs_sol": {
+        "z": -4.027,
+        "n_days": 29,
+        "spread_mean_pct": -0.448,
+        "spread_std_pct": 2.372,
+        "spread_std_used_pct": 2.372,
+        "method": "z of 24h (token-SOL) spread vs 30d daily spread distribution; std floored at 0.25pp"
+      },
+      "onchain_extras": {
+        "top_holders": null,
+        "deepest_pool_usd_reserve": null,
+        "notes": [
+          "synthetic demo: onchain extras disabled"
+        ]
+      },
+      "verdict": "TOKEN-SPECIFIC STRESS \u2014 breaking away from market downside",
+      "idiosyncratic_24h_pct": -10.0,
+      "risk_flags": [],
+      "contribution_to_portfolio_24h_pct": -5.5814,
+      "weight_pct": 46.512
+    },
+    {
+      "mint": "MINT_BETA",
+      "amount": 4000,
+      "cg_id": "beta",
+      "name": "Beta (synthetic)",
+      "symbol": "BETA",
+      "price_usd": 5.0,
+      "change_24h_pct": -2.1,
+      "change_7d_pct": -1.0,
+      "market_cap_usd": 500000000.0,
+      "categories": [
+        "Synthetic Category"
+      ],
+      "value_usd": 20000.0,
+      "benchmark_24h_pct": -2.0,
+      "benchmark_label": "category:synthetic-category (Synthetic Category)",
+      "benchmark_source": "coingecko:coins/categories/{id} market_cap_change_24h_percentage",
+      "decoupling_vs_sol": {
+        "z": -0.4,
+        "n_days": 29,
+        "spread_mean_pct": -0.0,
+        "spread_std_pct": 0.0,
+        "spread_std_used_pct": 0.25,
+        "method": "z of 24h (token-SOL) spread vs 30d daily spread distribution; std floored at 0.25pp"
+      },
+      "onchain_extras": {
+        "top_holders": null,
+        "deepest_pool_usd_reserve": null,
+        "notes": [
+          "synthetic demo: onchain extras disabled"
+        ]
+      },
+      "verdict": "SYSTEMIC \u2014 moving with its sector, not against it",
+      "idiosyncratic_24h_pct": -0.1,
+      "risk_flags": [],
+      "contribution_to_portfolio_24h_pct": -0.9767,
+      "weight_pct": 46.512
+    },
+    {
+      "mint": "So11111111111111111111111111111112",
+      "amount": 20,
+      "cg_id": "solana",
+      "name": "Solana (synthetic)",
+      "symbol": "SOL",
+      "price_usd": 150.0,
+      "change_24h_pct": -2.0,
+      "change_7d_pct": 3.0,
+      "market_cap_usd": 80000000000.0,
+      "categories": [],
+      "value_usd": 3000.0,
+      "benchmark_24h_pct": -2.0,
+      "benchmark_label": "solana (self-benchmark: SOL vs SOL)",
+      "benchmark_source": "coingecko:coins/solana market_data (native SOL is its own ecosystem benchmark)",
+      "decoupling_vs_sol": {
+        "z": 0.0,
+        "n_days": 29,
+        "spread_mean_pct": 0.0,
+        "spread_std_pct": 0.0,
+        "spread_std_used_pct": 0.25,
+        "method": "z of 24h (token-SOL) spread vs 30d daily spread distribution; std floored at 0.25pp"
+      },
+      "onchain_extras": {
+        "top_holders": null,
+        "deepest_pool_usd_reserve": null,
+        "notes": [
+          "synthetic demo: onchain extras disabled"
+        ]
+      },
+      "verdict": "SYSTEMIC \u2014 moving with its sector, not against it",
+      "idiosyncratic_24h_pct": 0.0,
+      "risk_flags": [],
+      "contribution_to_portfolio_24h_pct": -0.1395,
+      "weight_pct": 6.977
+    }
+  ],
+  "sources": {
+    "synthetic-demo": {
+      "fetched_at": "2026-12-06T12:10:56+00:00",
+      "ok": true,
+      "detail": "in-process synthetic market, no network"
+    }
+  }
+}

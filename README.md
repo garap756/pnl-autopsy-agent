@@ -73,6 +73,16 @@ see `.env.example`; the real `.env` is gitignored and chmod 600, never commit it
 | `CG_PRO_API_KEY` / `CG_DEMO_API_KEY` | Explicit pro/demo key overrides when you prefer separate variables. |
 | `SOLANA_RPC_URL` | Your own Solana RPC (recommended; public RPCs rate-limit). |
 
+## Live demo
+
+- **Hosted dashboard (auto-refreshed daily):** https://garap756.github.io/pnl-autopsy-agent/
+  GitHub Pages snapshot regenerated every day at 07:17 UTC by
+  `.github/workflows/refresh-dashboard.yml` (uses the `COINGECKO_API_KEY` repo
+  secret when present; degrades to public endpoints without it).
+- **Run it live yourself:** `python3 attribution_agent.py --serve --port 8000`
+  serves the same dashboard recomputed on each request (cached 5 min);
+  append `?wallet=<solana-address>` to analyze any wallet.
+
 ## How it works
 
 ```

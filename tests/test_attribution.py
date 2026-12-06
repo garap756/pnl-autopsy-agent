@@ -155,5 +155,21 @@ class TestKeyModes(unittest.TestCase):
         self.assertEqual(attempts[0][2], {})
 
 
+class TestLiveServerHelpers(unittest.TestCase):
+    def test_render_dashboard_contains_verdicts(self):
+        body = aa.render_dashboard(aa.synthetic_report())
+        self.assertIn("ALPHA", body)
+        self.assertIn("TOKEN-SPECIFIC STRESS", body)
+        self.assertIn("SYNTHETIC", body)
+
+    def test_valid_solana_address(self):
+        self.assertTrue(aa.valid_solana_address(aa.DEMO_WALLET))
+        self.assertTrue(aa.valid_solana_address("EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"))
+        self.assertFalse(aa.valid_solana_address("short"))
+        self.assertFalse(aa.valid_solana_address("0OIl-not-base58-!!!!!!!!!!!!!!!!!!!!!!"))
+        self.assertFalse(aa.valid_solana_address(""))
+        self.assertFalse(aa.valid_solana_address(None))
+
+
 if __name__ == "__main__":
     unittest.main()

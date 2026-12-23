@@ -1,6 +1,6 @@
 {
   "agent": "PnL Autopsy Agent for Solana Treasuries",
-  "generated_at": "2026-12-22T15:00:12+00:00",
+  "generated_at": "2026-12-23T14:53:44+00:00",
   "wallet": "CbU4oSFCk8SVgW23NLvb5BwctvWcZZHfxRD6HudP8gAo",
   "methodology": {
     "decomposition": "idiosyncratic_24h_pct = token 24h change - benchmark 24h change (benchmark = token's CoinGecko category, else SOL; label per-row)",
@@ -8,8 +8,8 @@
     "portfolio_effects": "value-weighted sums over the analyzed (top-N by value) holdings using CURRENT balances; weights therefore describe today's treasury, and 24h portfolio change is an approximation, not a traded-PnL ledger",
     "honesty": "every figure names its source endpoint/RPC call; unfetchable data is reported as unavailable with the error"
   },
-  "sol_24h_pct": -0.24093,
-  "total_value_usd_top_holdings": 23631112.22,
+  "sol_24h_pct": 1.62921,
+  "total_value_usd_top_holdings": 23939093.09,
   "holdings_total_from_rpc": 57,
   "holdings_deep_analyzed": 57,
   "phase1_pricing": "phase-1 batch onchain prices for 19/57 mints (coingecko:onchain/simple/networks/solana/token_price/{addresses})",
@@ -18,9 +18,9 @@
   "coverage_pct_of_priced_value": 100.0,
   "coverage_note": "coverage is over PRICED holdings only; unattributable_holdings (no CoinGecko price, often public-tier rate limits) are excluded from total_value_usd_top_holdings entirely",
   "portfolio_24h": {
-    "approx_total_change_pct": -0.562,
-    "market_effect_pct": -2.022,
-    "idiosyncratic_selection_effect_pct": 1.46,
+    "approx_total_change_pct": 1.454,
+    "market_effect_pct": 0.628,
+    "idiosyncratic_selection_effect_pct": 0.826,
     "reading": "idiosyncratic effect >= 0 = selection did not detract vs sectors in this window"
   },
   "holdings": [
@@ -30,10 +30,10 @@
       "cg_id": "jupiter-exchange-solana",
       "name": "Jupiter",
       "symbol": "JUP",
-      "price_usd": 0.186989,
-      "change_24h_pct": -0.56199,
-      "change_7d_pct": 0.65439,
-      "market_cap_usd": 636102037,
+      "price_usd": 0.189426,
+      "change_24h_pct": 1.45438,
+      "change_7d_pct": 4.69706,
+      "market_cap_usd": 644392287,
       "categories": [
         "Decentralized Exchange (DEX)",
         "Exchange-based Tokens",
@@ -47,41 +47,41 @@
         "Made in USA",
         "Unichain Ecosystem"
       ],
-      "value_usd": 23631096.33,
-      "benchmark_24h_pct": -2.021877621870405,
+      "value_usd": 23939076.92,
+      "benchmark_24h_pct": 0.628461728284339,
       "benchmark_label": "category:decentralized-exchange (Decentralized Exchange (DEX))",
       "benchmark_source": "coingecko:coins/categories/{id} market_cap_change_24h_percentage",
       "decoupling_vs_sol": {
-        "z": -0.166,
+        "z": -0.065,
         "n_days": 29,
-        "spread_mean_pct": 0.133,
-        "spread_std_pct": 2.726,
-        "spread_std_used_pct": 2.726,
+        "spread_mean_pct": -0.002,
+        "spread_std_pct": 2.66,
+        "spread_std_used_pct": 2.66,
         "method": "z of 24h (token-SOL) spread vs 30d daily spread distribution; std floored at 0.25pp"
       },
       "security": {
         "mint_authority_live": false,
         "freeze_authority_live": false,
         "source": "solana-rpc:getAccountInfo(jsonParsed)",
-        "supply_ui": "6861485310134011"
+        "supply_ui": "6861485271393755"
       },
       "onchain_extras": {
         "top_holders": {
           "top1_pct": 24.776,
-          "top10_pct": 64.751,
+          "top10_pct": 64.245,
           "holders_returned": 10,
           "source": "coingecko:onchain/networks/solana/tokens/{mint}/top_holders"
         },
-        "deepest_pool_usd_reserve": 1312939.4978,
+        "deepest_pool_usd_reserve": 1348928.5701,
         "notes": [],
         "pool_source": "coingecko:onchain/networks/solana/tokens/{mint}/pools"
       },
       "verdict": "SYSTEMIC \u2014 moving with its sector, not against it",
-      "idiosyncratic_24h_pct": 1.46,
+      "idiosyncratic_24h_pct": 0.826,
       "risk_flags": [
-        "holder concentration high: top10 hold 64.751% (CoinGecko top_holders)"
+        "holder concentration high: top10 hold 64.245% (CoinGecko top_holders)"
       ],
-      "contribution_to_portfolio_24h_pct": -0.562,
+      "contribution_to_portfolio_24h_pct": 1.4544,
       "weight_pct": 100.0
     },
     {
@@ -90,10 +90,10 @@
       "cg_id": "solana",
       "name": "Solana",
       "symbol": "SOL",
-      "price_usd": 57.46,
-      "change_24h_pct": -0.24093,
-      "change_7d_pct": 2.105,
-      "market_cap_usd": 34244953741,
+      "price_usd": 58.45,
+      "change_24h_pct": 1.62921,
+      "change_7d_pct": 6.29686,
+      "market_cap_usd": 34864806016,
       "categories": [
         "Smart Contract Platform",
         "Solana Ecosystem",
@@ -112,8 +112,8 @@
         "Coinbase 50 Index",
         "CoinList Launchpad"
       ],
-      "value_usd": 14.31,
-      "benchmark_24h_pct": -0.24093,
+      "value_usd": 14.56,
+      "benchmark_24h_pct": 1.62921,
       "benchmark_label": "solana (self-benchmark: SOL vs SOL)",
       "benchmark_source": "coingecko:coins/solana market_data (native SOL is its own ecosystem benchmark)",
       "decoupling_vs_sol": {
@@ -135,7 +135,7 @@
       "verdict": "SYSTEMIC \u2014 moving with its sector, not against it",
       "idiosyncratic_24h_pct": 0.0,
       "risk_flags": [],
-      "contribution_to_portfolio_24h_pct": -0.0,
+      "contribution_to_portfolio_24h_pct": 0.0,
       "weight_pct": 0.0
     },
     {
@@ -144,18 +144,18 @@
       "cg_id": "vibing-cat",
       "name": "Vibing Cat",
       "symbol": "VCAT",
-      "price_usd": 0.01623248,
+      "price_usd": 0.01663687,
       "change_24h_pct": null,
-      "change_7d_pct": 31.6868,
-      "market_cap_usd": 19841.31,
+      "change_7d_pct": 21.56014,
+      "market_cap_usd": 20336,
       "categories": [
         "Solana Ecosystem",
         "Meme",
         "Solana Meme",
         "Cat-Themed"
       ],
-      "value_usd": 1.12,
-      "benchmark_24h_pct": -0.4939890640308497,
+      "value_usd": 1.15,
+      "benchmark_24h_pct": 1.776938972767035,
       "benchmark_label": "category:meme-token (Meme)",
       "benchmark_source": "coingecko:coins/categories/{id} market_cap_change_24h_percentage",
       "decoupling_vs_sol": {
@@ -170,20 +170,20 @@
       },
       "onchain_extras": {
         "top_holders": {
-          "top1_pct": 34.402,
-          "top10_pct": 53.053,
+          "top1_pct": 34.662,
+          "top10_pct": 53.313,
           "holders_returned": 10,
           "source": "coingecko:onchain/networks/solana/tokens/{mint}/top_holders"
         },
-        "deepest_pool_usd_reserve": 13778.7739,
+        "deepest_pool_usd_reserve": 13990.9172,
         "notes": [],
         "pool_source": "coingecko:onchain/networks/solana/tokens/{mint}/pools"
       },
       "verdict": "UNATTRIBUTABLE \u2014 missing market data (see sources)",
       "idiosyncratic_24h_pct": null,
       "risk_flags": [
-        "holder concentration high: top10 hold 53.053% (CoinGecko top_holders)",
-        "deepest DEX pool only $13,779 reserve \u2014 thin liquidity amplifies any sell pressure"
+        "holder concentration high: top10 hold 53.313% (CoinGecko top_holders)",
+        "deepest DEX pool only $13,991 reserve \u2014 thin liquidity amplifies any sell pressure"
       ],
       "contribution_to_portfolio_24h_pct": null,
       "weight_pct": 0.0
@@ -201,7 +201,7 @@
       "market_cap_usd": null,
       "categories": [],
       "value_usd": 0.21,
-      "benchmark_24h_pct": -0.24093,
+      "benchmark_24h_pct": 1.62921,
       "benchmark_label": "solana-ecosystem (SOL 24h; token has no resolvable CoinGecko category)",
       "benchmark_source": "coingecko:simple/price ids=solana include_24hr_change",
       "decoupling_vs_sol": {
@@ -241,13 +241,13 @@
       "cg_id": null,
       "name": null,
       "symbol": "DM3Y4R",
-      "price_usd": 0.07724859759724224,
+      "price_usd": 0.07530826503356301,
       "change_24h_pct": null,
       "change_7d_pct": null,
       "market_cap_usd": null,
       "categories": [],
       "value_usd": 0.08,
-      "benchmark_24h_pct": -0.24093,
+      "benchmark_24h_pct": 1.62921,
       "benchmark_label": "solana-ecosystem (SOL 24h; token has no resolvable CoinGecko category)",
       "benchmark_source": "coingecko:simple/price ids=solana include_24hr_change",
       "decoupling_vs_sol": {
@@ -263,7 +263,7 @@
       "onchain_extras": {
         "top_holders": {
           "top1_pct": 8.516,
-          "top10_pct": 45.055,
+          "top10_pct": 45.288,
           "holders_returned": 10,
           "source": "coingecko:onchain/networks/solana/tokens/{mint}/top_holders"
         },
@@ -286,13 +286,13 @@
       "cg_id": null,
       "name": null,
       "symbol": "2FprjE",
-      "price_usd": 6.6474902234378686,
+      "price_usd": 6.69957246813783,
       "change_24h_pct": null,
       "change_7d_pct": null,
       "market_cap_usd": null,
       "categories": [],
       "value_usd": 0.07,
-      "benchmark_24h_pct": -0.24093,
+      "benchmark_24h_pct": 1.62921,
       "benchmark_label": "solana-ecosystem (SOL 24h; token has no resolvable CoinGecko category)",
       "benchmark_source": "coingecko:simple/price ids=solana include_24hr_change",
       "decoupling_vs_sol": {
@@ -307,19 +307,19 @@
       },
       "onchain_extras": {
         "top_holders": {
-          "top1_pct": 12.591,
-          "top10_pct": 37.775,
+          "top1_pct": 12.604,
+          "top10_pct": 37.788,
           "holders_returned": 10,
           "source": "coingecko:onchain/networks/solana/tokens/{mint}/top_holders"
         },
-        "deepest_pool_usd_reserve": 12329.1703,
+        "deepest_pool_usd_reserve": 12474.3745,
         "notes": [],
         "pool_source": "coingecko:onchain/networks/solana/tokens/{mint}/pools"
       },
       "verdict": "UNATTRIBUTABLE \u2014 missing market data (see sources)",
       "idiosyncratic_24h_pct": null,
       "risk_flags": [
-        "deepest DEX pool only $12,329 reserve \u2014 thin liquidity amplifies any sell pressure"
+        "deepest DEX pool only $12,474 reserve \u2014 thin liquidity amplifies any sell pressure"
       ],
       "contribution_to_portfolio_24h_pct": null,
       "weight_pct": 0.0
@@ -330,10 +330,10 @@
       "cg_id": "grrr",
       "name": "Grrr",
       "symbol": "GRRR",
-      "price_usd": 0.00010969,
-      "change_24h_pct": 3.02616,
-      "change_7d_pct": 2.52536,
-      "market_cap_usd": 109452,
+      "price_usd": 0.00011988,
+      "change_24h_pct": 9.18194,
+      "change_7d_pct": 12.38235,
+      "market_cap_usd": 119623,
       "categories": [
         "Solana Ecosystem",
         "Meme",
@@ -341,15 +341,15 @@
         "Pump.fun Ecosystem"
       ],
       "value_usd": 0.04,
-      "benchmark_24h_pct": -0.4939890640308497,
+      "benchmark_24h_pct": 1.776938972767035,
       "benchmark_label": "category:meme-token (Meme)",
       "benchmark_source": "coingecko:coins/categories/{id} market_cap_change_24h_percentage",
       "decoupling_vs_sol": {
-        "z": 0.565,
+        "z": 1.418,
         "n_days": 29,
-        "spread_mean_pct": 0.263,
-        "spread_std_pct": 5.314,
-        "spread_std_used_pct": 5.314,
+        "spread_mean_pct": 0.173,
+        "spread_std_pct": 5.206,
+        "spread_std_used_pct": 5.206,
         "method": "z of 24h (token-SOL) spread vs 30d daily spread distribution; std floored at 0.25pp"
       },
       "security": {
@@ -360,20 +360,20 @@
       },
       "onchain_extras": {
         "top_holders": {
-          "top1_pct": 16.5,
-          "top10_pct": 50.246,
+          "top1_pct": 16.624,
+          "top10_pct": 50.371,
           "holders_returned": 10,
           "source": "coingecko:onchain/networks/solana/tokens/{mint}/top_holders"
         },
-        "deepest_pool_usd_reserve": 36171.8682,
+        "deepest_pool_usd_reserve": 38190.7692,
         "notes": [],
         "pool_source": "coingecko:onchain/networks/solana/tokens/{mint}/pools"
       },
       "verdict": "TOKEN-SPECIFIC OUTPERFORMANCE",
-      "idiosyncratic_24h_pct": 3.52,
+      "idiosyncratic_24h_pct": 7.405,
       "risk_flags": [
-        "holder concentration high: top10 hold 50.246% (CoinGecko top_holders)",
-        "deepest DEX pool only $36,172 reserve \u2014 thin liquidity amplifies any sell pressure"
+        "holder concentration high: top10 hold 50.371% (CoinGecko top_holders)",
+        "deepest DEX pool only $38,191 reserve \u2014 thin liquidity amplifies any sell pressure"
       ],
       "contribution_to_portfolio_24h_pct": 0.0,
       "weight_pct": 0.0
@@ -384,25 +384,25 @@
       "cg_id": "btc25",
       "name": "$BTC25",
       "symbol": "$BTC25",
-      "price_usd": 1.016e-05,
-      "change_24h_pct": -0.24508,
-      "change_7d_pct": 1.8324,
-      "market_cap_usd": 17374.35,
+      "price_usd": 1.035e-05,
+      "change_24h_pct": 1.82715,
+      "change_7d_pct": 5.263,
+      "market_cap_usd": 17691.26,
       "categories": [
         "Solana Ecosystem",
         "Meme",
         "Solana Meme"
       ],
       "value_usd": 0.02,
-      "benchmark_24h_pct": -0.4939890640308497,
+      "benchmark_24h_pct": 1.776938972767035,
       "benchmark_label": "category:meme-token (Meme)",
       "benchmark_source": "coingecko:coins/categories/{id} market_cap_change_24h_percentage",
       "decoupling_vs_sol": {
-        "z": -0.131,
+        "z": 0.18,
         "n_days": 29,
-        "spread_mean_pct": 0.074,
-        "spread_std_pct": 0.595,
-        "spread_std_used_pct": 0.595,
+        "spread_mean_pct": 0.092,
+        "spread_std_pct": 0.592,
+        "spread_std_used_pct": 0.592,
         "method": "z of 24h (token-SOL) spread vs 30d daily spread distribution; std floored at 0.25pp"
       },
       "security": {
@@ -413,863 +413,863 @@
       },
       "onchain_extras": {
         "top_holders": {
-          "top1_pct": 88.964,
+          "top1_pct": 88.96,
           "top10_pct": 99.111,
           "holders_returned": 10,
           "source": "coingecko:onchain/networks/solana/tokens/{mint}/top_holders"
         },
-        "deepest_pool_usd_reserve": 26366.1411,
+        "deepest_pool_usd_reserve": 26707.8022,
         "notes": [],
         "pool_source": "coingecko:onchain/networks/solana/tokens/{mint}/pools"
       },
       "verdict": "SYSTEMIC \u2014 moving with its sector, not against it",
-      "idiosyncratic_24h_pct": 0.249,
+      "idiosyncratic_24h_pct": 0.05,
       "risk_flags": [
         "holder concentration high: top10 hold 99.111% (CoinGecko top_holders)",
-        "deepest DEX pool only $26,366 reserve \u2014 thin liquidity amplifies any sell pressure"
+        "deepest DEX pool only $26,708 reserve \u2014 thin liquidity amplifies any sell pressure"
       ],
-      "contribution_to_portfolio_24h_pct": -0.0,
+      "contribution_to_portfolio_24h_pct": 0.0,
       "weight_pct": 0.0
     }
   ],
   "sources": {
     "solana-rpc:getBalance@https://api.mainnet-beta.solana.com": {
-      "fetched_at": "2026-12-22T14:59:18+00:00",
+      "fetched_at": "2026-12-23T14:52:57+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "solana-rpc:getTokenAccountsByOwner:programId=3VQ5DA@https://api.mainnet-beta.solana.com": {
-      "fetched_at": "2026-12-22T14:59:18+00:00",
+      "fetched_at": "2026-12-23T14:52:57+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "solana-rpc:getTokenAccountsByOwner:programId=pPxuEB@https://api.mainnet-beta.solana.com": {
-      "fetched_at": "2026-12-22T14:59:18+00:00",
+      "fetched_at": "2026-12-23T14:52:57+00:00",
       "ok": false,
       "detail": "{'code': -32602, 'message': 'Invalid param: unrecognized Token program id'}"
     },
     "solana-rpc:getTokenAccountsByOwner:programId=pPxuEB@https://solana-rpc.publicnode.com": {
-      "fetched_at": "2026-12-22T14:59:18+00:00",
+      "fetched_at": "2026-12-23T14:52:57+00:00",
       "ok": false,
       "detail": "HTTP Error 403: Forbidden"
     },
     "solana-rpc:getTokenAccountsByOwner:programId=pPxuEB@https://rpc.ankr.com/solana": {
-      "fetched_at": "2026-12-22T14:59:19+00:00",
+      "fetched_at": "2026-12-23T14:52:57+00:00",
       "ok": false,
       "detail": "HTTP Error 403: Forbidden"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana": {
-      "fetched_at": "2026-12-22T14:59:19+00:00",
+      "fetched_at": "2026-12-23T14:52:57+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=usd&days=30&interval=daily": {
-      "fetched_at": "2026-12-22T14:59:19+00:00",
+      "fetched_at": "2026-12-23T14:52:57+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/So11111111111111111111111111111112,Au8QxU2R1yDLpJYQJznCfhFaewGEp8QsHDnKcrv8pump,8t2WMthVyBwuNUJzRxrv34bRJG4yGrfGZh99qP17cv93,FEdzs6cJieQcqyqbpXfhPmAedB6bM2RoiHqn9VieNkhv,8iHBh6WE3Z4GKmPEWxr5ro9Gz8c7t9Lm5Adc3zEspump,H7N54K1TjCgRtRLanZaPaDczdKFBTAiA4grvcVuArQzr,61jtjqTeW7SM8ajt37SitMegfjVt44kVeHt5Bitbpump,ArUyEVWGCzZMtAxcPmNH8nDFZ4kMjxrMbpsQf3NEpump,7xMsiAKVRDYcdrqRbS8h94hReBddaw4bEmwFfESXLoSb,FydqZgukg1NYAw55BWmZS8e3rDBbH4vsyFhELB29Sger,GRbsDibyh7iJrkk18bm49qk7NhkUsAWh9hE3DKVmpump,DkvwVzAyrMEdyqVGxF8JHVqGaxugyx68ETB2AzB3vugy,9Cpw9PtFEkjKfxXVVHKhkq9K3dB8ubh9EojZnv7Epump,AMjzRn1TBQwQfNAjHFeBb7uGbbqbJB7FzXAnGgdFPk6K,TrumpJTcsT9qQNg5mFwQzdUkg18Af68QXJgxeUYbo8b,6xbPNG5m1PPJh8ts9B9zxeqgjkjkgdbxxJp8gJqpsEFK,FGA5p3kr5SY3fFcGMFXXtepXrgWnfaT1Xkcfmrg9pump,2sBzM32KabqCZgkA6A7UeT4SttDbKikzzVrvrniSpump,DM3Y4R7n1HGhP9AkNT6Ex4w1qQTpgq1TyujrMDX11FMT,4VC7UYqBo9Siw8ZnkPXfw9D3dzYCiVrPDzs9XRtyRJMH,5hrT5zyNe9NDG3C1AvuxT3oAfhKNM6uSNQ3fRsxXpump,JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,6ktQUBDCFPxb5VXsoZWQ8Ch2bJS7UdK1cAkhufnWKy5Z,dab15vg2k8zGJPy4xM2DH2G2BY3khrqduXapzYAV3y8,H5hygVvXiYxk2a3BVtjiqcDJK8TdHTB5u5U1fXEuBAGS": {
-      "fetched_at": "2026-12-22T14:59:19+00:00",
+      "fetched_at": "2026-12-23T14:52:58+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/H7bTHGb5Cvo5fGe5jBDNDPUv8KykQnzyZA3qZ8sH7yxw,4FL8cCHQHZCHCpkjDgW81k6fGDsvytcL1t8qJsQiaHVW,3EYPdbzY1Fji67HVh7RzNnDYyek3XfdkN5Cdj463HjZs,BuxGr8kmpxiTyZormSLEzNxjDX59wTuX6Uj5aDzWm5mf,BLZEEuZUBVqFhj8adcCFPJvPVCiCyVmh3hkJMrU8KuJA,iVvjsd5C79WVKFVdfEJbtiTNFZwx46JUZSmc8dApump,ESFf7ugFF6vkurs8PPREJhBx62UuFHDnurB6gLjnpump,57RKkwaEYLaSmLCBkB3Pwsd2twQwWsFSCJqP1qXQpump,2FprjEk4MTSY9CxpKuENbGDdy69R15GHhtHpG5Durdbq,4v7TVrzCQPp2nNHn9twrf3eyHQqcy7ieVSLY4xE2hqV,4yE5Rm4rHqeifvSQ9FwtZZMdxG3AxJrwXWbTubhik9an,8JaibGAB3S6mUfgairHPnShFU29ujEmZTCNtzxRUpump,DxDxKQ6gfcTxQfQ8JGJ5NaJPeEokqVxohETaqZwBmtGS,DbwF3KWnjCK6nhyB48a9piMSdJphmPFVSfgtLP3cT712,EYwNqD3BrrmHYFC5xfEsELZmKapsQbjv3xHsNdg4pump,H7qwZ5kMWPpb7p8nvrF2iCErYQCznPSnjn2ZbboAevYr,CANRSB3v9Z3ufjfaWDbQtz4cTR84vBi1f2XHj7vaHNFA,VP9UaBXLM4KYRvyjisu65rz8BU5xNAbewU7LVmyU2x4,7DGJnYfJrYiP5CKBx6wpbu8F5Ya1swdFoesuCrAKCzZc,CpKHRSnbph5w8DL96PREJnZg2Ng6nu5wz6y7KqK343Kw,DNrmDMs2czDaAwgzg2BmvM7Jn5ZqA6VN5huRqCrSpump,n54ZwXEcLnc3o7zK48nhrLV4KTU5wWD4iq7Gvdt5tik,9sDGyJ1Hy12Q3g2ifmPzBXnE5RG6avKUHw4yaH837XRL,5jtbBv8LHBZrL1SnPmm3nnUrNFyk9Uda2BhwJFUkZKAj,8DomNpr3qKb1Zr5bWRXNkZLW3PGMTPLM8YQ8Ud44yC72": {
-      "fetched_at": "2026-12-22T14:59:19+00:00",
+      "fetched_at": "2026-12-23T14:52:58+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/D7zjfSM96GNL7228ZER2Kn2vaBdq5Sz1adCm8HC6pump,B4rcQiw8qDKuqPUjKERZGsuqyW4hNMKf8wRJ3AK4y8nn,GLiB37nqnPDghvVHFS9CJ21c5BDUQxSJS3BXBWduVoPm,3QsEPPYRZrYHsHyMyhR1JDNimDjVn3x6inj562TDXZmw,pShgfwna4e9K9ryPBcdHZ3r9QU6YCvjVVWsEFer8hL3,DUhWgHD3KgHHmsYdQdJHDv359bySNzigYcqJ45Gcpump,8UN5dTsXmcYtTCB1xFojtQxTdGgpc4QZ1D2MxGmCpump": {
-      "fetched_at": "2026-12-22T14:59:20+00:00",
+      "fetched_at": "2026-12-23T14:52:58+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
-      "fetched_at": "2026-12-22T14:59:20+00:00",
+      "fetched_at": "2026-12-23T14:52:59+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/categories": {
-      "fetched_at": "2026-12-22T14:59:20+00:00",
+      "fetched_at": "2026-12-23T14:52:59+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/categories/decentralized-exchange": {
-      "fetched_at": "2026-12-22T14:59:20+00:00",
+      "fetched_at": "2026-12-23T14:52:59+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&days=30&interval=daily": {
-      "fetched_at": "2026-12-22T14:59:21+00:00",
+      "fetched_at": "2026-12-23T14:52:59+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "solana-rpc:getAccountInfo@https://api.mainnet-beta.solana.com": {
-      "fetched_at": "2026-12-22T14:59:45+00:00",
+      "fetched_at": "2026-12-23T14:53:20+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/top_holders": {
-      "fetched_at": "2026-12-22T14:59:21+00:00",
+      "fetched_at": "2026-12-23T14:52:59+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools": {
-      "fetched_at": "2026-12-22T14:59:21+00:00",
+      "fetched_at": "2026-12-23T14:53:00+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/VP9UaBXLM4KYRvyjisu65rz8BU5xNAbewU7LVmyU2x4": {
-      "fetched_at": "2026-12-22T14:59:22+00:00",
+      "fetched_at": "2026-12-23T14:53:00+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/categories/solana-ecosystem": {
-      "fetched_at": "2026-12-22T14:59:22+00:00",
+      "fetched_at": "2026-12-23T14:53:01+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/categories/meme-token": {
-      "fetched_at": "2026-12-22T14:59:22+00:00",
+      "fetched_at": "2026-12-23T14:53:01+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/VP9UaBXLM4KYRvyjisu65rz8BU5xNAbewU7LVmyU2x4/top_holders": {
-      "fetched_at": "2026-12-22T14:59:22+00:00",
+      "fetched_at": "2026-12-23T14:53:01+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/VP9UaBXLM4KYRvyjisu65rz8BU5xNAbewU7LVmyU2x4/pools": {
-      "fetched_at": "2026-12-22T14:59:23+00:00",
+      "fetched_at": "2026-12-23T14:53:01+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/pShgfwna4e9K9ryPBcdHZ3r9QU6YCvjVVWsEFer8hL3": {
-      "fetched_at": "2026-12-22T14:59:23+00:00",
+      "fetched_at": "2026-12-23T14:53:02+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/pShgfwna4e9K9ryPBcdHZ3r9QU6YCvjVVWsEFer8hL3": {
-      "fetched_at": "2026-12-22T14:59:23+00:00",
+      "fetched_at": "2026-12-23T14:53:02+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/pShgfwna4e9K9ryPBcdHZ3r9QU6YCvjVVWsEFer8hL3/top_holders": {
-      "fetched_at": "2026-12-22T14:59:24+00:00",
+      "fetched_at": "2026-12-23T14:53:02+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/pShgfwna4e9K9ryPBcdHZ3r9QU6YCvjVVWsEFer8hL3/pools": {
-      "fetched_at": "2026-12-22T14:59:24+00:00",
+      "fetched_at": "2026-12-23T14:53:03+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/DM3Y4R7n1HGhP9AkNT6Ex4w1qQTpgq1TyujrMDX11FMT": {
-      "fetched_at": "2026-12-22T14:59:24+00:00",
+      "fetched_at": "2026-12-23T14:53:03+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/DM3Y4R7n1HGhP9AkNT6Ex4w1qQTpgq1TyujrMDX11FMT": {
-      "fetched_at": "2026-12-22T14:59:25+00:00",
+      "fetched_at": "2026-12-23T14:53:03+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DM3Y4R7n1HGhP9AkNT6Ex4w1qQTpgq1TyujrMDX11FMT/top_holders": {
-      "fetched_at": "2026-12-22T14:59:25+00:00",
+      "fetched_at": "2026-12-23T14:53:03+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DM3Y4R7n1HGhP9AkNT6Ex4w1qQTpgq1TyujrMDX11FMT/pools": {
-      "fetched_at": "2026-12-22T14:59:25+00:00",
+      "fetched_at": "2026-12-23T14:53:04+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/2FprjEk4MTSY9CxpKuENbGDdy69R15GHhtHpG5Durdbq": {
-      "fetched_at": "2026-12-22T14:59:26+00:00",
+      "fetched_at": "2026-12-23T14:53:04+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/2FprjEk4MTSY9CxpKuENbGDdy69R15GHhtHpG5Durdbq": {
-      "fetched_at": "2026-12-22T14:59:26+00:00",
+      "fetched_at": "2026-12-23T14:53:04+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2FprjEk4MTSY9CxpKuENbGDdy69R15GHhtHpG5Durdbq/top_holders": {
-      "fetched_at": "2026-12-22T14:59:26+00:00",
+      "fetched_at": "2026-12-23T14:53:04+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2FprjEk4MTSY9CxpKuENbGDdy69R15GHhtHpG5Durdbq/pools": {
-      "fetched_at": "2026-12-22T14:59:26+00:00",
+      "fetched_at": "2026-12-23T14:53:05+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/DUhWgHD3KgHHmsYdQdJHDv359bySNzigYcqJ45Gcpump": {
-      "fetched_at": "2026-12-22T14:59:27+00:00",
+      "fetched_at": "2026-12-23T14:53:05+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/grrr/market_chart?vs_currency=usd&days=30&interval=daily": {
-      "fetched_at": "2026-12-22T14:59:27+00:00",
+      "fetched_at": "2026-12-23T14:53:05+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DUhWgHD3KgHHmsYdQdJHDv359bySNzigYcqJ45Gcpump/top_holders": {
-      "fetched_at": "2026-12-22T14:59:28+00:00",
+      "fetched_at": "2026-12-23T14:53:06+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DUhWgHD3KgHHmsYdQdJHDv359bySNzigYcqJ45Gcpump/pools": {
-      "fetched_at": "2026-12-22T14:59:28+00:00",
+      "fetched_at": "2026-12-23T14:53:06+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/6xbPNG5m1PPJh8ts9B9zxeqgjkjkgdbxxJp8gJqpsEFK": {
-      "fetched_at": "2026-12-22T14:59:28+00:00",
+      "fetched_at": "2026-12-23T14:53:06+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/btc25/market_chart?vs_currency=usd&days=30&interval=daily": {
-      "fetched_at": "2026-12-22T14:59:29+00:00",
+      "fetched_at": "2026-12-23T14:53:06+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6xbPNG5m1PPJh8ts9B9zxeqgjkjkgdbxxJp8gJqpsEFK/top_holders": {
-      "fetched_at": "2026-12-22T14:59:29+00:00",
+      "fetched_at": "2026-12-23T14:53:07+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6xbPNG5m1PPJh8ts9B9zxeqgjkjkgdbxxJp8gJqpsEFK/pools": {
-      "fetched_at": "2026-12-22T14:59:29+00:00",
+      "fetched_at": "2026-12-23T14:53:07+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/AMjzRn1TBQwQfNAjHFeBb7uGbbqbJB7FzXAnGgdFPk6K": {
-      "fetched_at": "2026-12-22T14:59:30+00:00",
+      "fetched_at": "2026-12-23T14:53:07+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/categories/exchange-based-tokens": {
-      "fetched_at": "2026-12-22T14:59:30+00:00",
+      "fetched_at": "2026-12-23T14:53:08+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solcex/market_chart?vs_currency=usd&days=30&interval=daily": {
-      "fetched_at": "2026-12-22T14:59:30+00:00",
+      "fetched_at": "2026-12-23T14:53:08+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/AMjzRn1TBQwQfNAjHFeBb7uGbbqbJB7FzXAnGgdFPk6K/top_holders": {
-      "fetched_at": "2026-12-22T14:59:30+00:00",
+      "fetched_at": "2026-12-23T14:53:08+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/AMjzRn1TBQwQfNAjHFeBb7uGbbqbJB7FzXAnGgdFPk6K/pools": {
-      "fetched_at": "2026-12-22T14:59:31+00:00",
+      "fetched_at": "2026-12-23T14:53:08+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/n54ZwXEcLnc3o7zK48nhrLV4KTU5wWD4iq7Gvdt5tik": {
-      "fetched_at": "2026-12-22T14:59:31+00:00",
+      "fetched_at": "2026-12-23T14:53:09+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/peepo-sol/market_chart?vs_currency=usd&days=30&interval=daily": {
-      "fetched_at": "2026-12-22T14:59:31+00:00",
+      "fetched_at": "2026-12-23T14:53:09+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/n54ZwXEcLnc3o7zK48nhrLV4KTU5wWD4iq7Gvdt5tik/top_holders": {
-      "fetched_at": "2026-12-22T14:59:32+00:00",
+      "fetched_at": "2026-12-23T14:53:09+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/n54ZwXEcLnc3o7zK48nhrLV4KTU5wWD4iq7Gvdt5tik/pools": {
-      "fetched_at": "2026-12-22T14:59:32+00:00",
+      "fetched_at": "2026-12-23T14:53:09+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/2sBzM32KabqCZgkA6A7UeT4SttDbKikzzVrvrniSpump": {
-      "fetched_at": "2026-12-22T14:59:32+00:00",
+      "fetched_at": "2026-12-23T14:53:10+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/2sBzM32KabqCZgkA6A7UeT4SttDbKikzzVrvrniSpump": {
-      "fetched_at": "2026-12-22T14:59:33+00:00",
+      "fetched_at": "2026-12-23T14:53:10+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2sBzM32KabqCZgkA6A7UeT4SttDbKikzzVrvrniSpump/top_holders": {
-      "fetched_at": "2026-12-22T14:59:33+00:00",
+      "fetched_at": "2026-12-23T14:53:10+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/2sBzM32KabqCZgkA6A7UeT4SttDbKikzzVrvrniSpump/pools": {
-      "fetched_at": "2026-12-22T14:59:33+00:00",
+      "fetched_at": "2026-12-23T14:53:11+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/4VC7UYqBo9Siw8ZnkPXfw9D3dzYCiVrPDzs9XRtyRJMH": {
-      "fetched_at": "2026-12-22T14:59:34+00:00",
+      "fetched_at": "2026-12-23T14:53:11+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/categories/retail": {
-      "fetched_at": "2026-12-22T14:59:34+00:00",
+      "fetched_at": "2026-12-23T14:53:11+00:00",
+      "ok": true,
+      "detail": "200 OK"
+    },
+    "https://pro-api.coingecko.com/api/v3/coins/insane-labz/market_chart?vs_currency=usd&days=30&interval=daily": {
+      "fetched_at": "2026-12-23T14:53:11+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4VC7UYqBo9Siw8ZnkPXfw9D3dzYCiVrPDzs9XRtyRJMH/top_holders": {
-      "fetched_at": "2026-12-22T14:59:34+00:00",
+      "fetched_at": "2026-12-23T14:53:12+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4VC7UYqBo9Siw8ZnkPXfw9D3dzYCiVrPDzs9XRtyRJMH/pools": {
-      "fetched_at": "2026-12-22T14:59:34+00:00",
+      "fetched_at": "2026-12-23T14:53:12+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/H5hygVvXiYxk2a3BVtjiqcDJK8TdHTB5u5U1fXEuBAGS": {
-      "fetched_at": "2026-12-22T14:59:35+00:00",
+      "fetched_at": "2026-12-23T14:53:12+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/privacydex/market_chart?vs_currency=usd&days=30&interval=daily": {
-      "fetched_at": "2026-12-22T14:59:35+00:00",
+      "fetched_at": "2026-12-23T14:53:13+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/H5hygVvXiYxk2a3BVtjiqcDJK8TdHTB5u5U1fXEuBAGS/top_holders": {
-      "fetched_at": "2026-12-22T14:59:35+00:00",
+      "fetched_at": "2026-12-23T14:53:13+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/H5hygVvXiYxk2a3BVtjiqcDJK8TdHTB5u5U1fXEuBAGS/pools": {
-      "fetched_at": "2026-12-22T14:59:36+00:00",
+      "fetched_at": "2026-12-23T14:53:13+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/DNrmDMs2czDaAwgzg2BmvM7Jn5ZqA6VN5huRqCrSpump": {
-      "fetched_at": "2026-12-22T14:59:36+00:00",
+      "fetched_at": "2026-12-23T14:53:13+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/DNrmDMs2czDaAwgzg2BmvM7Jn5ZqA6VN5huRqCrSpump": {
-      "fetched_at": "2026-12-22T14:59:36+00:00",
+      "fetched_at": "2026-12-23T14:53:14+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DNrmDMs2czDaAwgzg2BmvM7Jn5ZqA6VN5huRqCrSpump/top_holders": {
-      "fetched_at": "2026-12-22T14:59:37+00:00",
+      "fetched_at": "2026-12-23T14:53:14+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DNrmDMs2czDaAwgzg2BmvM7Jn5ZqA6VN5huRqCrSpump/pools": {
-      "fetched_at": "2026-12-22T14:59:37+00:00",
+      "fetched_at": "2026-12-23T14:53:14+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/H7bTHGb5Cvo5fGe5jBDNDPUv8KykQnzyZA3qZ8sH7yxw": {
-      "fetched_at": "2026-12-22T14:59:38+00:00",
+      "fetched_at": "2026-12-23T14:53:14+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/gummy/market_chart?vs_currency=usd&days=30&interval=daily": {
-      "fetched_at": "2026-12-22T14:59:38+00:00",
+      "fetched_at": "2026-12-23T14:53:15+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/H7bTHGb5Cvo5fGe5jBDNDPUv8KykQnzyZA3qZ8sH7yxw/top_holders": {
-      "fetched_at": "2026-12-22T14:59:38+00:00",
+      "fetched_at": "2026-12-23T14:53:15+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/H7bTHGb5Cvo5fGe5jBDNDPUv8KykQnzyZA3qZ8sH7yxw/pools": {
-      "fetched_at": "2026-12-22T14:59:38+00:00",
+      "fetched_at": "2026-12-23T14:53:15+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/BLZEEuZUBVqFhj8adcCFPJvPVCiCyVmh3hkJMrU8KuJA": {
-      "fetched_at": "2026-12-22T14:59:39+00:00",
+      "fetched_at": "2026-12-23T14:53:16+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/categories/liquid-staking-governance-tokens": {
-      "fetched_at": "2026-12-22T14:59:39+00:00",
+      "fetched_at": "2026-12-23T14:53:16+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solblaze/market_chart?vs_currency=usd&days=30&interval=daily": {
-      "fetched_at": "2026-12-22T14:59:39+00:00",
+      "fetched_at": "2026-12-23T14:53:16+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/BLZEEuZUBVqFhj8adcCFPJvPVCiCyVmh3hkJMrU8KuJA/top_holders": {
-      "fetched_at": "2026-12-22T14:59:39+00:00",
+      "fetched_at": "2026-12-23T14:53:16+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/BLZEEuZUBVqFhj8adcCFPJvPVCiCyVmh3hkJMrU8KuJA/pools": {
-      "fetched_at": "2026-12-22T14:59:40+00:00",
+      "fetched_at": "2026-12-23T14:53:16+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/ArUyEVWGCzZMtAxcPmNH8nDFZ4kMjxrMbpsQf3NEpump": {
-      "fetched_at": "2026-12-22T14:59:40+00:00",
+      "fetched_at": "2026-12-23T14:53:17+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/ArUyEVWGCzZMtAxcPmNH8nDFZ4kMjxrMbpsQf3NEpump": {
-      "fetched_at": "2026-12-22T14:59:40+00:00",
+      "fetched_at": "2026-12-23T14:53:17+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/ArUyEVWGCzZMtAxcPmNH8nDFZ4kMjxrMbpsQf3NEpump/top_holders": {
-      "fetched_at": "2026-12-22T14:59:41+00:00",
+      "fetched_at": "2026-12-23T14:53:17+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/ArUyEVWGCzZMtAxcPmNH8nDFZ4kMjxrMbpsQf3NEpump/pools": {
-      "fetched_at": "2026-12-22T14:59:41+00:00",
+      "fetched_at": "2026-12-23T14:53:17+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/7DGJnYfJrYiP5CKBx6wpbu8F5Ya1swdFoesuCrAKCzZc": {
-      "fetched_at": "2026-12-22T14:59:41+00:00",
+      "fetched_at": "2026-12-23T14:53:18+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/melon-dog/market_chart?vs_currency=usd&days=30&interval=daily": {
-      "fetched_at": "2026-12-22T14:59:42+00:00",
+      "fetched_at": "2026-12-23T14:53:18+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7DGJnYfJrYiP5CKBx6wpbu8F5Ya1swdFoesuCrAKCzZc/top_holders": {
-      "fetched_at": "2026-12-22T14:59:42+00:00",
+      "fetched_at": "2026-12-23T14:53:18+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/7DGJnYfJrYiP5CKBx6wpbu8F5Ya1swdFoesuCrAKCzZc/pools": {
-      "fetched_at": "2026-12-22T14:59:42+00:00",
+      "fetched_at": "2026-12-23T14:53:19+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/4v7TVrzCQPp2nNHn9twrf3eyHQqcy7ieVSLY4xE2hqV": {
-      "fetched_at": "2026-12-22T14:59:43+00:00",
+      "fetched_at": "2026-12-23T14:53:19+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/quitcoin/market_chart?vs_currency=usd&days=30&interval=daily": {
-      "fetched_at": "2026-12-22T14:59:43+00:00",
+      "fetched_at": "2026-12-23T14:53:19+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4v7TVrzCQPp2nNHn9twrf3eyHQqcy7ieVSLY4xE2hqV/top_holders": {
-      "fetched_at": "2026-12-22T14:59:43+00:00",
+      "fetched_at": "2026-12-23T14:53:19+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/4v7TVrzCQPp2nNHn9twrf3eyHQqcy7ieVSLY4xE2hqV/pools": {
-      "fetched_at": "2026-12-22T14:59:44+00:00",
+      "fetched_at": "2026-12-23T14:53:20+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/GLiB37nqnPDghvVHFS9CJ21c5BDUQxSJS3BXBWduVoPm": {
-      "fetched_at": "2026-12-22T14:59:44+00:00",
-      "ok": true,
-      "detail": "200 OK"
-    },
-    "https://pro-api.coingecko.com/api/v3/coins/chedda-2/market_chart?vs_currency=usd&days=30&interval=daily": {
-      "fetched_at": "2026-12-22T14:59:45+00:00",
+      "fetched_at": "2026-12-23T14:53:20+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GLiB37nqnPDghvVHFS9CJ21c5BDUQxSJS3BXBWduVoPm/top_holders": {
-      "fetched_at": "2026-12-22T14:59:45+00:00",
+      "fetched_at": "2026-12-23T14:53:20+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/GLiB37nqnPDghvVHFS9CJ21c5BDUQxSJS3BXBWduVoPm/pools": {
-      "fetched_at": "2026-12-22T14:59:45+00:00",
+      "fetched_at": "2026-12-23T14:53:21+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/So11111111111111111111111111111112/top_holders": {
-      "fetched_at": "2026-12-22T14:59:46+00:00",
+      "fetched_at": "2026-12-23T14:53:21+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/So11111111111111111111111111111112/pools": {
-      "fetched_at": "2026-12-22T14:59:46+00:00",
+      "fetched_at": "2026-12-23T14:53:21+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/Au8QxU2R1yDLpJYQJznCfhFaewGEp8QsHDnKcrv8pump": {
-      "fetched_at": "2026-12-22T14:59:46+00:00",
+      "fetched_at": "2026-12-23T14:53:22+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/Au8QxU2R1yDLpJYQJznCfhFaewGEp8QsHDnKcrv8pump": {
-      "fetched_at": "2026-12-22T14:59:46+00:00",
+      "fetched_at": "2026-12-23T14:53:22+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/8t2WMthVyBwuNUJzRxrv34bRJG4yGrfGZh99qP17cv93": {
-      "fetched_at": "2026-12-22T14:59:47+00:00",
+      "fetched_at": "2026-12-23T14:53:22+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/8t2WMthVyBwuNUJzRxrv34bRJG4yGrfGZh99qP17cv93": {
-      "fetched_at": "2026-12-22T14:59:47+00:00",
+      "fetched_at": "2026-12-23T14:53:22+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/FEdzs6cJieQcqyqbpXfhPmAedB6bM2RoiHqn9VieNkhv": {
-      "fetched_at": "2026-12-22T14:59:48+00:00",
+      "fetched_at": "2026-12-23T14:53:23+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/FEdzs6cJieQcqyqbpXfhPmAedB6bM2RoiHqn9VieNkhv": {
-      "fetched_at": "2026-12-22T14:59:48+00:00",
+      "fetched_at": "2026-12-23T14:53:23+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/8iHBh6WE3Z4GKmPEWxr5ro9Gz8c7t9Lm5Adc3zEspump": {
-      "fetched_at": "2026-12-22T14:59:48+00:00",
+      "fetched_at": "2026-12-23T14:53:24+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/8iHBh6WE3Z4GKmPEWxr5ro9Gz8c7t9Lm5Adc3zEspump": {
-      "fetched_at": "2026-12-22T14:59:48+00:00",
+      "fetched_at": "2026-12-23T14:53:24+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/H7N54K1TjCgRtRLanZaPaDczdKFBTAiA4grvcVuArQzr": {
-      "fetched_at": "2026-12-22T14:59:49+00:00",
+      "fetched_at": "2026-12-23T14:53:24+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/H7N54K1TjCgRtRLanZaPaDczdKFBTAiA4grvcVuArQzr": {
-      "fetched_at": "2026-12-22T14:59:49+00:00",
+      "fetched_at": "2026-12-23T14:53:24+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/61jtjqTeW7SM8ajt37SitMegfjVt44kVeHt5Bitbpump": {
-      "fetched_at": "2026-12-22T14:59:50+00:00",
+      "fetched_at": "2026-12-23T14:53:25+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/61jtjqTeW7SM8ajt37SitMegfjVt44kVeHt5Bitbpump": {
-      "fetched_at": "2026-12-22T14:59:50+00:00",
+      "fetched_at": "2026-12-23T14:53:25+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/7xMsiAKVRDYcdrqRbS8h94hReBddaw4bEmwFfESXLoSb": {
-      "fetched_at": "2026-12-22T14:59:50+00:00",
+      "fetched_at": "2026-12-23T14:53:25+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/7xMsiAKVRDYcdrqRbS8h94hReBddaw4bEmwFfESXLoSb": {
-      "fetched_at": "2026-12-22T14:59:51+00:00",
+      "fetched_at": "2026-12-23T14:53:25+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/FydqZgukg1NYAw55BWmZS8e3rDBbH4vsyFhELB29Sger": {
-      "fetched_at": "2026-12-22T14:59:51+00:00",
+      "fetched_at": "2026-12-23T14:53:26+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/FydqZgukg1NYAw55BWmZS8e3rDBbH4vsyFhELB29Sger": {
-      "fetched_at": "2026-12-22T14:59:51+00:00",
+      "fetched_at": "2026-12-23T14:53:26+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/GRbsDibyh7iJrkk18bm49qk7NhkUsAWh9hE3DKVmpump": {
-      "fetched_at": "2026-12-22T14:59:52+00:00",
+      "fetched_at": "2026-12-23T14:53:27+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/GRbsDibyh7iJrkk18bm49qk7NhkUsAWh9hE3DKVmpump": {
-      "fetched_at": "2026-12-22T14:59:52+00:00",
+      "fetched_at": "2026-12-23T14:53:27+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/DkvwVzAyrMEdyqVGxF8JHVqGaxugyx68ETB2AzB3vugy": {
-      "fetched_at": "2026-12-22T14:59:52+00:00",
+      "fetched_at": "2026-12-23T14:53:27+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/DkvwVzAyrMEdyqVGxF8JHVqGaxugyx68ETB2AzB3vugy": {
-      "fetched_at": "2026-12-22T14:59:53+00:00",
+      "fetched_at": "2026-12-23T14:53:27+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/9Cpw9PtFEkjKfxXVVHKhkq9K3dB8ubh9EojZnv7Epump": {
-      "fetched_at": "2026-12-22T14:59:53+00:00",
+      "fetched_at": "2026-12-23T14:53:28+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/9Cpw9PtFEkjKfxXVVHKhkq9K3dB8ubh9EojZnv7Epump": {
-      "fetched_at": "2026-12-22T14:59:53+00:00",
+      "fetched_at": "2026-12-23T14:53:28+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/TrumpJTcsT9qQNg5mFwQzdUkg18Af68QXJgxeUYbo8b": {
-      "fetched_at": "2026-12-22T14:59:54+00:00",
+      "fetched_at": "2026-12-23T14:53:28+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/TrumpJTcsT9qQNg5mFwQzdUkg18Af68QXJgxeUYbo8b": {
-      "fetched_at": "2026-12-22T14:59:54+00:00",
+      "fetched_at": "2026-12-23T14:53:29+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/FGA5p3kr5SY3fFcGMFXXtepXrgWnfaT1Xkcfmrg9pump": {
-      "fetched_at": "2026-12-22T14:59:55+00:00",
+      "fetched_at": "2026-12-23T14:53:29+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/FGA5p3kr5SY3fFcGMFXXtepXrgWnfaT1Xkcfmrg9pump": {
-      "fetched_at": "2026-12-22T14:59:55+00:00",
+      "fetched_at": "2026-12-23T14:53:29+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/5hrT5zyNe9NDG3C1AvuxT3oAfhKNM6uSNQ3fRsxXpump": {
-      "fetched_at": "2026-12-22T14:59:55+00:00",
+      "fetched_at": "2026-12-23T14:53:30+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/5hrT5zyNe9NDG3C1AvuxT3oAfhKNM6uSNQ3fRsxXpump": {
-      "fetched_at": "2026-12-22T14:59:55+00:00",
+      "fetched_at": "2026-12-23T14:53:30+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/6ktQUBDCFPxb5VXsoZWQ8Ch2bJS7UdK1cAkhufnWKy5Z": {
-      "fetched_at": "2026-12-22T14:59:56+00:00",
+      "fetched_at": "2026-12-23T14:53:30+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/6ktQUBDCFPxb5VXsoZWQ8Ch2bJS7UdK1cAkhufnWKy5Z": {
-      "fetched_at": "2026-12-22T14:59:56+00:00",
+      "fetched_at": "2026-12-23T14:53:30+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/dab15vg2k8zGJPy4xM2DH2G2BY3khrqduXapzYAV3y8": {
-      "fetched_at": "2026-12-22T14:59:57+00:00",
+      "fetched_at": "2026-12-23T14:53:31+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/dab15vg2k8zGJPy4xM2DH2G2BY3khrqduXapzYAV3y8": {
-      "fetched_at": "2026-12-22T14:59:57+00:00",
+      "fetched_at": "2026-12-23T14:53:31+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/4FL8cCHQHZCHCpkjDgW81k6fGDsvytcL1t8qJsQiaHVW": {
-      "fetched_at": "2026-12-22T14:59:57+00:00",
+      "fetched_at": "2026-12-23T14:53:31+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/4FL8cCHQHZCHCpkjDgW81k6fGDsvytcL1t8qJsQiaHVW": {
-      "fetched_at": "2026-12-22T14:59:57+00:00",
+      "fetched_at": "2026-12-23T14:53:32+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/3EYPdbzY1Fji67HVh7RzNnDYyek3XfdkN5Cdj463HjZs": {
-      "fetched_at": "2026-12-22T14:59:58+00:00",
+      "fetched_at": "2026-12-23T14:53:32+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/3EYPdbzY1Fji67HVh7RzNnDYyek3XfdkN5Cdj463HjZs": {
-      "fetched_at": "2026-12-22T14:59:58+00:00",
+      "fetched_at": "2026-12-23T14:53:32+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/BuxGr8kmpxiTyZormSLEzNxjDX59wTuX6Uj5aDzWm5mf": {
-      "fetched_at": "2026-12-22T14:59:59+00:00",
+      "fetched_at": "2026-12-23T14:53:33+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/BuxGr8kmpxiTyZormSLEzNxjDX59wTuX6Uj5aDzWm5mf": {
-      "fetched_at": "2026-12-22T14:59:59+00:00",
+      "fetched_at": "2026-12-23T14:53:33+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/iVvjsd5C79WVKFVdfEJbtiTNFZwx46JUZSmc8dApump": {
-      "fetched_at": "2026-12-22T14:59:59+00:00",
+      "fetched_at": "2026-12-23T14:53:33+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/iVvjsd5C79WVKFVdfEJbtiTNFZwx46JUZSmc8dApump": {
-      "fetched_at": "2026-12-22T14:59:59+00:00",
+      "fetched_at": "2026-12-23T14:53:33+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/ESFf7ugFF6vkurs8PPREJhBx62UuFHDnurB6gLjnpump": {
-      "fetched_at": "2026-12-22T15:00:00+00:00",
+      "fetched_at": "2026-12-23T14:53:34+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/ESFf7ugFF6vkurs8PPREJhBx62UuFHDnurB6gLjnpump": {
-      "fetched_at": "2026-12-22T15:00:00+00:00",
+      "fetched_at": "2026-12-23T14:53:34+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/57RKkwaEYLaSmLCBkB3Pwsd2twQwWsFSCJqP1qXQpump": {
-      "fetched_at": "2026-12-22T15:00:01+00:00",
+      "fetched_at": "2026-12-23T14:53:35+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/57RKkwaEYLaSmLCBkB3Pwsd2twQwWsFSCJqP1qXQpump": {
-      "fetched_at": "2026-12-22T15:00:01+00:00",
+      "fetched_at": "2026-12-23T14:53:35+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/4yE5Rm4rHqeifvSQ9FwtZZMdxG3AxJrwXWbTubhik9an": {
-      "fetched_at": "2026-12-22T15:00:02+00:00",
+      "fetched_at": "2026-12-23T14:53:35+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/4yE5Rm4rHqeifvSQ9FwtZZMdxG3AxJrwXWbTubhik9an": {
-      "fetched_at": "2026-12-22T15:00:02+00:00",
+      "fetched_at": "2026-12-23T14:53:35+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/8JaibGAB3S6mUfgairHPnShFU29ujEmZTCNtzxRUpump": {
-      "fetched_at": "2026-12-22T15:00:02+00:00",
+      "fetched_at": "2026-12-23T14:53:36+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/8JaibGAB3S6mUfgairHPnShFU29ujEmZTCNtzxRUpump": {
-      "fetched_at": "2026-12-22T15:00:03+00:00",
+      "fetched_at": "2026-12-23T14:53:36+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/DxDxKQ6gfcTxQfQ8JGJ5NaJPeEokqVxohETaqZwBmtGS": {
-      "fetched_at": "2026-12-22T15:00:03+00:00",
+      "fetched_at": "2026-12-23T14:53:36+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/DxDxKQ6gfcTxQfQ8JGJ5NaJPeEokqVxohETaqZwBmtGS": {
-      "fetched_at": "2026-12-22T15:00:03+00:00",
+      "fetched_at": "2026-12-23T14:53:36+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/DbwF3KWnjCK6nhyB48a9piMSdJphmPFVSfgtLP3cT712": {
-      "fetched_at": "2026-12-22T15:00:04+00:00",
+      "fetched_at": "2026-12-23T14:53:37+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/DbwF3KWnjCK6nhyB48a9piMSdJphmPFVSfgtLP3cT712": {
-      "fetched_at": "2026-12-22T15:00:04+00:00",
+      "fetched_at": "2026-12-23T14:53:37+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/EYwNqD3BrrmHYFC5xfEsELZmKapsQbjv3xHsNdg4pump": {
-      "fetched_at": "2026-12-22T15:00:05+00:00",
+      "fetched_at": "2026-12-23T14:53:38+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/EYwNqD3BrrmHYFC5xfEsELZmKapsQbjv3xHsNdg4pump": {
-      "fetched_at": "2026-12-22T15:00:05+00:00",
+      "fetched_at": "2026-12-23T14:53:38+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/H7qwZ5kMWPpb7p8nvrF2iCErYQCznPSnjn2ZbboAevYr": {
-      "fetched_at": "2026-12-22T15:00:05+00:00",
+      "fetched_at": "2026-12-23T14:53:38+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/H7qwZ5kMWPpb7p8nvrF2iCErYQCznPSnjn2ZbboAevYr": {
-      "fetched_at": "2026-12-22T15:00:05+00:00",
+      "fetched_at": "2026-12-23T14:53:38+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/CANRSB3v9Z3ufjfaWDbQtz4cTR84vBi1f2XHj7vaHNFA": {
-      "fetched_at": "2026-12-22T15:00:06+00:00",
+      "fetched_at": "2026-12-23T14:53:39+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/CANRSB3v9Z3ufjfaWDbQtz4cTR84vBi1f2XHj7vaHNFA": {
-      "fetched_at": "2026-12-22T15:00:06+00:00",
+      "fetched_at": "2026-12-23T14:53:39+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/CpKHRSnbph5w8DL96PREJnZg2Ng6nu5wz6y7KqK343Kw": {
-      "fetched_at": "2026-12-22T15:00:07+00:00",
+      "fetched_at": "2026-12-23T14:53:39+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/CpKHRSnbph5w8DL96PREJnZg2Ng6nu5wz6y7KqK343Kw": {
-      "fetched_at": "2026-12-22T15:00:07+00:00",
+      "fetched_at": "2026-12-23T14:53:39+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/9sDGyJ1Hy12Q3g2ifmPzBXnE5RG6avKUHw4yaH837XRL": {
-      "fetched_at": "2026-12-22T15:00:07+00:00",
+      "fetched_at": "2026-12-23T14:53:40+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/9sDGyJ1Hy12Q3g2ifmPzBXnE5RG6avKUHw4yaH837XRL": {
-      "fetched_at": "2026-12-22T15:00:08+00:00",
+      "fetched_at": "2026-12-23T14:53:40+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/5jtbBv8LHBZrL1SnPmm3nnUrNFyk9Uda2BhwJFUkZKAj": {
-      "fetched_at": "2026-12-22T15:00:08+00:00",
+      "fetched_at": "2026-12-23T14:53:41+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/5jtbBv8LHBZrL1SnPmm3nnUrNFyk9Uda2BhwJFUkZKAj": {
-      "fetched_at": "2026-12-22T15:00:08+00:00",
+      "fetched_at": "2026-12-23T14:53:41+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/8DomNpr3qKb1Zr5bWRXNkZLW3PGMTPLM8YQ8Ud44yC72": {
-      "fetched_at": "2026-12-22T15:00:09+00:00",
+      "fetched_at": "2026-12-23T14:53:41+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/8DomNpr3qKb1Zr5bWRXNkZLW3PGMTPLM8YQ8Ud44yC72": {
-      "fetched_at": "2026-12-22T15:00:09+00:00",
+      "fetched_at": "2026-12-23T14:53:41+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/D7zjfSM96GNL7228ZER2Kn2vaBdq5Sz1adCm8HC6pump": {
-      "fetched_at": "2026-12-22T15:00:10+00:00",
+      "fetched_at": "2026-12-23T14:53:42+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/D7zjfSM96GNL7228ZER2Kn2vaBdq5Sz1adCm8HC6pump": {
-      "fetched_at": "2026-12-22T15:00:10+00:00",
+      "fetched_at": "2026-12-23T14:53:42+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/B4rcQiw8qDKuqPUjKERZGsuqyW4hNMKf8wRJ3AK4y8nn": {
-      "fetched_at": "2026-12-22T15:00:10+00:00",
+      "fetched_at": "2026-12-23T14:53:42+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/B4rcQiw8qDKuqPUjKERZGsuqyW4hNMKf8wRJ3AK4y8nn": {
-      "fetched_at": "2026-12-22T15:00:11+00:00",
+      "fetched_at": "2026-12-23T14:53:42+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/3QsEPPYRZrYHsHyMyhR1JDNimDjVn3x6inj562TDXZmw": {
-      "fetched_at": "2026-12-22T15:00:11+00:00",
+      "fetched_at": "2026-12-23T14:53:43+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/3QsEPPYRZrYHsHyMyhR1JDNimDjVn3x6inj562TDXZmw": {
-      "fetched_at": "2026-12-22T15:00:11+00:00",
+      "fetched_at": "2026-12-23T14:53:43+00:00",
       "ok": true,
       "detail": "200 OK"
     },
     "https://pro-api.coingecko.com/api/v3/coins/solana/contract/8UN5dTsXmcYtTCB1xFojtQxTdGgpc4QZ1D2MxGmCpump": {
-      "fetched_at": "2026-12-22T15:00:12+00:00",
+      "fetched_at": "2026-12-23T14:53:44+00:00",
       "ok": false,
       "detail": "HTTP 404"
     },
     "https://pro-api.coingecko.com/api/v3/onchain/simple/networks/solana/token_price/8UN5dTsXmcYtTCB1xFojtQxTdGgpc4QZ1D2MxGmCpump": {
-      "fetched_at": "2026-12-22T15:00:12+00:00",
+      "fetched_at": "2026-12-23T14:53:44+00:00",
       "ok": true,
       "detail": "200 OK"
     }
